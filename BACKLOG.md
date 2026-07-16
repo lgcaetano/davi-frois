@@ -5,12 +5,12 @@ Itens que ainda faltam para a versão final. Os itens concluídos registram o qu
 ## Conteúdo obrigatório
 
 - [x] **Foto profissional do Davi** — recebida, otimizada em WebP e aplicada ao hero das 3 variações.
-- [x] **Fotos antes/depois** — 5 pares recebidos, otimizados em WebP e aplicados ao carrossel. As cópias publicadas têm tarjas pretas opacas achatadas sobre os olhos; os originais não são referenciados nem versionados.
-- [ ] **Consentimento por escrito dos 5 pacientes** — confirmar antes de tratar a página como produção, mesmo com a identidade visualmente preservada.
+- [x] **Fotos antes/depois** — 6 pares recebidos, otimizados em WebP e aplicados ao carrossel. As cópias publicadas têm tarjas pretas opacas achatadas sobre os olhos; os originais não são referenciados nem versionados.
+- [ ] **Consentimento por escrito dos 6 pacientes** — confirmar antes de tratar a página como produção, mesmo com a identidade visualmente preservada.
 - [ ] **Descrição e período de cada evolução** — hoje os cartões usam apenas "Paciente N · evolução individual" para não inventar dados.
 - [x] **Fotos de competição do Davi** — 5 imagens recebidas, otimizadas e aplicadas à galeria responsiva da seção "Por que confiar em mim?".
 - [ ] **Depoimentos reais** — a seção de exemplos foi mantida com `hidden` e não aparece na página. Reativar somente quando houver 3+ depoimentos reais aprovados, removendo o atributo `hidden`.
-- [ ] **Número do WhatsApp** — trocar `5531999999999` em TODOS os links `wa.me` (buscar por `wa.me/` nos arquivos).
+- [x] **Número do WhatsApp** — `+55 31 9522-2552`, aplicado como `553195222552` em todos os links `wa.me` das 3 variações.
 - [ ] **CRN** — número de registro no Conselho Regional de Nutricionistas. O placeholder foi removido da interface; incluir o número real no hero e no rodapé quando recebido.
 - [x] **Bloco de confiança e experiência** — conteúdo recebido do Davi e aplicado: pós-graduação pela UniGuaçu, 7 competições, mais de 400 pacientes e mais de 500 atendimentos. As alegações são fornecidas pelo cliente e devem ser documentalmente verdadeiras.
 - [x] **Perguntas frequentes** — 12 respostas recebidas do Davi e aplicadas nas 3 variações no lugar visível dos depoimentos.
