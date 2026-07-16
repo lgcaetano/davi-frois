@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Davi Frois — Nutrição Esportiva Baseada em Evidências | Belo Horizonte</title>
-<meta name="description" content="Nutrição esportiva baseada em evidências com Davi Frois, nutricionista e atleta. Plano alimentar que funciona na vida real, com comida de verdade. Atendimento online e presencial em Belo Horizonte. Comece pelo WhatsApp.">
+<meta name="description" content="Acompanhamento nutricional 100% online com Davi Frois, nutricionista pós-graduado e atleta. Plano individualizado, ajustes por 60 dias e foco em resultados sustentáveis.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Davi Frois — Nutrição Esportiva Baseada em Evidências">
-<meta property="og:description" content="Ciência + prática de quem vive o esporte. Plano alimentar real, resultados duradouros. Online e presencial em BH.">
+<meta property="og:description" content="Acompanhamento nutricional 100% online por 60 dias, com plano individualizado e ajustes durante todo o processo.">
 <meta property="og:url" content="https://lgcaetano.github.io/davi-frois/v1-escura.html">
 <meta property="og:locale" content="pt_BR">
 <script type="application/ld+json">
@@ -15,9 +15,10 @@
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   "name": "Davi Frois — Nutrição Esportiva",
-  "description": "Nutrição esportiva baseada em evidências. Atendimento online e presencial em Belo Horizonte.",
-  "areaServed": "Belo Horizonte, MG e todo o Brasil (online)",
-  "address": {"@type": "PostalAddress", "addressLocality": "Belo Horizonte", "addressRegion": "MG", "addressCountry": "BR"},
+  "description": "Acompanhamento nutricional 100% online, personalizado por 60 dias, com foco em emagrecimento, hipertrofia e composição corporal.",
+  "serviceType": "Acompanhamento nutricional online",
+  "areaServed": {"@type": "Country", "name": "Brasil"},
+  "offers": {"@type": "Offer", "price": "349", "priceCurrency": "BRL", "description": "Acompanhamento completo de 60 dias"},
   "sameAs": ["https://instagram.com/davifrois"]
 }
 </script>
@@ -140,6 +141,11 @@
   .competition-shot::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(255,255,255,.04);pointer-events:none}
   .quem p{color:var(--ink-70);margin-bottom:16px}
   .quem p strong{color:var(--white)}
+  .experience-title{font-family:var(--display);font-size:1.35rem;font-weight:400;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-soft);margin:26px 0 14px}
+  .experience-list{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:24px}
+  .experience-list li{display:flex;align-items:flex-start;gap:10px;padding:14px;border-radius:12px;border:1px solid rgba(236,196,64,.18);background:rgba(42,56,117,.25);color:var(--ink-70);font-size:.88rem;line-height:1.45}
+  .experience-icon{font-size:1.1rem;line-height:1.3}
+  .trust-closing{padding-left:16px;border-left:3px solid var(--gold-mid)}
 
   /* carrossel antes/depois */
   .carousel{position:relative;max-width:560px;margin-left:auto;margin-right:auto;overflow:hidden}
@@ -179,6 +185,19 @@
   .step h3{font-size:1.15rem;margin-bottom:10px}
   .step p{color:var(--ink-70);font-size:.95rem}
 
+  /* perguntas frequentes */
+  .faq-list{max-width:900px}
+  .faq-item{border:1px solid rgba(236,196,64,.2);border-radius:14px;background:rgba(20,29,68,.58);overflow:hidden}
+  .faq-item + .faq-item{margin-top:10px}
+  .faq-item summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:20px 22px;color:var(--white);font-weight:700}
+  .faq-item summary::-webkit-details-marker{display:none}
+  .faq-item summary::after{content:"+";flex:none;font-family:var(--display);font-size:1.7rem;font-weight:400;line-height:1;color:var(--gold)}
+  .faq-item[open] summary{color:var(--gold-soft)}
+  .faq-item[open] summary::after{content:"−"}
+  .faq-answer{padding:0 22px 20px;color:var(--ink-70)}
+  .faq-answer p + p{margin-top:10px}
+  .faq-answer strong{color:var(--gold-soft)}
+
   /* depoimentos */
   .depos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
   .depo{padding:30px 26px;border-radius:18px;background:var(--navy-900);border:1px solid rgba(255,255,255,.07);
@@ -209,10 +228,18 @@
   html.js .rv.on{opacity:1;transform:none}
 
   @media (max-width:840px){
-    .hero-grid,.quem-grid{grid-template-columns:1fr}
+    .hero-grid{display:flex;flex-direction:column;gap:0}
+    .hero-copy{display:contents}
+    .hero-grid .kicker{order:1;align-self:flex-start}
+    .hero-grid .hero-photo{order:2;width:100%;max-width:420px;margin:0 auto 32px}
+    .hero-grid h1{order:3}
+    .hero-grid .subtitle{order:4}
+    .hero-grid .cta-row{order:5}
+    .hero-grid .cred{order:6}
+    .quem-grid{grid-template-columns:1fr}
     .steps,.depos{grid-template-columns:1fr}
+    .experience-list{grid-template-columns:1fr}
     .hero{padding-top:28px}
-    .hero-photo{max-width:420px;margin:0 auto}
     .logo img{height:52px}
   }
 </style>
@@ -233,7 +260,7 @@
   <!-- HERO -->
   <section class="hero wrap">
     <div class="hero-grid">
-      <div>
+      <div class="hero-copy">
         <span class="kicker">Nutricionista &middot; Atleta &middot; Belo Horizonte</span>
         <h1>Nutrição esportiva <em class="gold-text">baseada em evidências</em>, aplicada por quem vive o esporte e faz dieta na prática.</h1>
         <p class="subtitle">Alimentação precisa funcionar no dia a dia, na vida real. Por isso, uno a ciência à experiência prática para criar estratégias que se encaixem na sua rotina, com comida de verdade e foco em resultados duradouros.</p>
@@ -244,7 +271,7 @@
           </a>
           <a class="btn-ghost" href="#acompanhamento">Quero conhecer o acompanhamento</a>
         </div>
-        <p class="cred">Nutricionista <strong>CRN-9 00000 [PLACEHOLDER]</strong> &middot; Atendimento online para todo o Brasil e presencial em BH</p>
+        <p class="cred">Nutricionista esportivo &middot; Atendimento 100% online para todo o Brasil</p>
       </div>
       <div class="hero-photo rv">
         <img src="assets/davi-profissional.webp" alt="Davi Frois, nutricionista esportivo e atleta de fisiculturismo" width="1023" height="1537" fetchpriority="high" decoding="async">
@@ -262,10 +289,20 @@
         <figure class="competition-shot"><img src="assets/competition-3.webp" alt="Davi Frois no palco durante competição de fisiculturismo" width="900" height="1280" loading="lazy" decoding="async"></figure>
         <figure class="competition-shot"><img src="assets/competition-5.webp" alt="Davi Frois posando no palco durante competição de fisiculturismo" width="1000" height="1438" loading="lazy" decoding="async"></figure>
       </div>
-      <div class="rv">
-        <h2 class="sec-title">Quem é <span class="gold-text">Davi Frois</span></h2>
-        <p><strong>Sou Davi Frois, nutricionista esportivo e atleta de fisiculturismo.</strong> Minha experiência une o conhecimento científico à vivência prática de quem segue, há anos, uma rotina de dieta, treino e busca por alta performance.</p>
-        <p>Ao longo da minha trajetória, já acompanhei <strong>mais de 400 pacientes</strong> com diferentes objetivos, rotinas e realidades. Essa experiência me ensinou que uma boa estratégia nutricional não pode funcionar só no papel — <strong>ela precisa funcionar na sua vida</strong>.</p>
+      <div class="trust-copy rv">
+        <h2 class="sec-title">Por que <span class="gold-text">confiar em mim?</span></h2>
+        <p><strong>Sou Davi Frois, nutricionista esportivo e atleta de fisiculturismo.</strong> Minha missão é oferecer um acompanhamento baseado em ciência, experiência prática e atenção individual a cada paciente.</p>
+        <p>Ao longo da minha trajetória, construí uma base sólida para ajudar pessoas a emagrecer, ganhar massa muscular e melhorar a composição corporal com estratégias eficientes e sustentáveis.</p>
+        <h3 class="experience-title">Minha experiência</h3>
+        <ul class="experience-list">
+          <li><span class="experience-icon" aria-hidden="true">🎓</span><span>Nutricionista pós-graduado em Emagrecimento e Metabolismo pela UniGuaçu.</span></li>
+          <li><span class="experience-icon" aria-hidden="true">🏆</span><span>Atleta de fisiculturismo, com experiência prática em preparação física e composição corporal.</span></li>
+          <li><span class="experience-icon" aria-hidden="true">🥇</span><span>Participação em 7 competições de fisiculturismo.</span></li>
+          <li><span class="experience-icon" aria-hidden="true">👥</span><span>Mais de 400 pacientes diferentes atendidos.</span></li>
+          <li><span class="experience-icon" aria-hidden="true">📈</span><span>Mais de 500 atendimentos realizados.</span></li>
+          <li><span class="experience-icon" aria-hidden="true">💻</span><span>Atendimento 100% online, com acompanhamento personalizado durante todo o processo.</span></li>
+        </ul>
+        <p class="trust-closing">Acredito que resultados consistentes não vêm de dietas extremas, mas de um planejamento individualizado, baseado em evidências científicas e adaptado à rotina de cada pessoa. Meu compromisso é oferecer um acompanhamento próximo, prático e focado em resultados reais e duradouros.</p>
       </div>
     </div>
   </section>
@@ -309,16 +346,72 @@
   <!-- COMO FUNCIONA -->
   <section class="wrap">
     <h2 class="sec-title rv">Como funciona</h2>
-    <p class="sec-lead rv">Simples, direto e acompanhado do início ao fim.</p>
+    <p class="sec-lead rv">Consulta online, plano entregue no atendimento e 60 dias de acompanhamento.</p>
     <div class="steps">
-      <div class="step rv"><h3>Avaliação completa</h3><p>Anamnese detalhada: rotina, treino, preferências alimentares, exames e objetivos. Aqui a estratégia começa a nascer.</p></div>
-      <div class="step rv"><h3>Plano alimentar</h3><p>Plano individualizado com comida de verdade, que cabe na sua rotina e no seu bolso — sem terrorismo nutricional.</p></div>
-      <div class="step rv"><h3>Ajustes contínuos</h3><p>Acompanhamento próximo com reavaliações periódicas. O plano evolui junto com o seu corpo e a sua vida.</p></div>
+      <div class="step rv"><h3>Consulta online</h3><p>Antes da videochamada, você envia peso, altura, data de nascimento e três fotos corporais. Na consulta, faço uma anamnese completa para entender sua rotina e seus objetivos.</p></div>
+      <div class="step rv"><h3>Plano entregue na consulta</h3><p>A dieta considera preferências, horários, condições de saúde e alimentos do seu dia a dia. Ela é elaborada e entregue durante o próprio atendimento.</p></div>
+      <div class="step rv"><h3>60 dias de acompanhamento</h3><p>Durante esse período, você pode tirar dúvidas, informar dificuldades e receber os ajustes necessários de acordo com sua evolução.</p></div>
     </div>
   </section>
 
-  <!-- DEPOIMENTOS -->
-  <section class="wrap">
+  <!-- FAQ -->
+  <section class="wrap faq-section" id="faq">
+    <h2 class="sec-title rv">Perguntas <span class="gold-text">frequentes</span></h2>
+    <p class="sec-lead rv">Tudo o que você precisa saber antes de começar.</p>
+    <div class="faq-list rv">
+      <details class="faq-item" open>
+        <summary>Como funciona o acompanhamento?</summary>
+        <div class="faq-answer"><p>O acompanhamento é realizado 100% online, por videochamada. Antes da consulta, você envia seu peso, altura, data de nascimento e três fotos corporais para avaliação.</p><p>Durante a consulta, faço uma anamnese completa para entender sua rotina, seus objetivos, preferências alimentares e dificuldades. A dieta é elaborada e entregue durante o próprio atendimento.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Preciso enviar fotos?</summary>
+        <div class="faq-answer"><p>As fotos são importantes para avaliar sua composição corporal e acompanhar sua evolução ao longo do processo.</p><p>Você pode enviá-las de short, top, roupa de banho ou da forma que se sentir mais confortável. As imagens são utilizadas exclusivamente para avaliação e acompanhamento, com total privacidade.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>O acompanhamento serve apenas para emagrecimento?</summary>
+        <div class="faq-answer"><p>Não. O acompanhamento é indicado para quem deseja emagrecer, ganhar massa muscular, melhorar a composição corporal, organizar a alimentação ou alcançar objetivos relacionados à saúde e ao desempenho físico.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>A dieta é personalizada?</summary>
+        <div class="faq-answer"><p>Sim. O planejamento alimentar é desenvolvido individualmente, considerando sua rotina, preferências, horários, objetivos, condições de saúde e os alimentos que fazem parte do seu dia a dia.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Vou precisar comer alimentos difíceis ou caros?</summary>
+        <div class="faq-answer"><p>Não. A dieta é montada com alimentos acessíveis e compatíveis com sua realidade. O objetivo é criar um planejamento que você realmente consiga seguir.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Posso substituir alimentos da dieta?</summary>
+        <div class="faq-answer"><p>Sim. O planejamento pode incluir opções de substituição para facilitar sua rotina e aumentar sua liberdade alimentar sem comprometer os resultados.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Quanto tempo dura o acompanhamento?</summary>
+        <div class="faq-answer"><p>O acompanhamento tem duração de 60 dias. Durante esse período, você poderá tirar dúvidas, informar dificuldades e realizar os ajustes necessários no planejamento.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>A dieta é entregue quando?</summary>
+        <div class="faq-answer"><p>A dieta é elaborada e entregue durante a própria consulta, após a anamnese e a avaliação individual.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Como são feitos os ajustes?</summary>
+        <div class="faq-answer"><p>Os ajustes são realizados de acordo com sua evolução, adesão, dificuldades, mudanças na rotina e resposta ao planejamento alimentar.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Preciso treinar para fazer o acompanhamento?</summary>
+        <div class="faq-answer"><p>Não. O acompanhamento pode ser realizado mesmo por quem ainda não pratica atividade física. A estratégia será adaptada ao seu momento e aos seus objetivos.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Qual é o valor do acompanhamento?</summary>
+        <div class="faq-answer"><p>O investimento para o acompanhamento completo de 60 dias é de <strong>R$ 349</strong>.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Como faço para agendar?</summary>
+        <div class="faq-answer"><p>Basta clicar no botão abaixo e entrar em contato pelo WhatsApp. Você receberá todas as orientações para realizar o pagamento, enviar seus dados e agendar a consulta.</p></div>
+      </details>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS — remover hidden quando houver depoimentos reais aprovados -->
+  <section class="wrap" id="depoimentos" hidden>
     <h2 class="sec-title rv">O que dizem os pacientes</h2>
     <p class="sec-lead rv">Quem vive o acompanhamento na prática.</p>
     <div class="depos">
@@ -331,7 +424,7 @@
   <!-- CTA FINAL -->
   <section class="final wrap">
     <h2 class="sec-title rv">Pronto para levar sua <span class="gold-text">nutrição a sério?</span></h2>
-    <p class="rv">Comece hoje um acompanhamento feito para a sua rotina, com ciência e prática de quem vive o esporte.</p>
+    <p class="rv">Acompanhamento completo de 60 dias por <strong>R$ 349</strong>, com plano personalizado e ajustes durante todo o processo.</p>
     <a class="btn-wa rv" href="https://wa.me/5531999999999?text=Ol%C3%A1%20Davi!%20Quero%20come%C3%A7ar%20meu%20acompanhamento." target="_blank" rel="noopener">
       <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4-4.9-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5l-.3.5c-.2.2-.3.4-.1.7.1.3.7 1.1 1.5 1.8 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.7.8c.3.1.5.2.5.3.1.1.1.6-.1 1Z"/></svg>
       Começar atendimento
@@ -342,7 +435,7 @@
 <footer>
   <div class="wrap">
     <div class="foot-row">
-      <span>© <span id="yr"></span> Davi Frois — Nutricionista CRN-9 00000 [PLACEHOLDER]</span>
+      <span>© <span id="yr"></span> Davi Frois — Nutricionista esportivo</span>
       <a href="https://instagram.com/davifrois" target="_blank" rel="noopener">@davifrois</a>
     </div>
     <p class="foot-disc">Os resultados do acompanhamento nutricional variam de pessoa para pessoa e dependem de inúmeros fatores individuais. Este serviço não garante resultados específicos.</p>
