@@ -1,0 +1,9 @@
+# CocoIndex Code (ccc)
+/.cocoindex_code/
+
+# Local source photos; published pages use optimized/redacted derivatives only
+assets/before_*.PNG
+assets/after_*.PNG
+assets/pro_photo.JPEG
+assets/comp_*.[Jj][Pp][Gg]
+assets/comp_*.[Jj][Pp][Ee][Gg]

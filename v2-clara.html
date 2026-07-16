@@ -8,7 +8,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Davi Frois — Nutrição Esportiva Baseada em Evidências">
 <meta property="og:description" content="Ciência + prática de quem vive o esporte. Plano alimentar real, resultados duradouros. Online e presencial em BH.">
-<meta property="og:url" content="https://davifrois.com.br/">
+<meta property="og:url" content="https://lgcaetano.github.io/davi-frois/v2-clara.html">
 <meta property="og:locale" content="pt_BR">
 <script type="application/ld+json">
 {
@@ -44,7 +44,7 @@
     --body:      'Hanken Grotesk', sans-serif;
   }
   *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
+  html{scroll-behavior:smooth;overflow-x:hidden}
   body{font-family:var(--body);background:var(--paper);color:var(--ink);line-height:1.65;overflow-x:hidden}
   ::selection{background:var(--gold);color:var(--navy-deep)}
   .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
@@ -92,6 +92,7 @@
   .hero-photo{position:relative;aspect-ratio:4/5;border-radius:200px 200px 22px 22px;overflow:hidden;
     background:linear-gradient(195deg,#e7e2d1, #d6d0ba);border:1px solid var(--line);
     display:flex;align-items:flex-end;justify-content:center;box-shadow:0 24px 60px rgba(42,56,117,.14)}
+  .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 22%;display:block}
   .hero-photo .ph-sil{width:74%;opacity:.28;fill:var(--navy)}
   .ph-tag{position:absolute;top:16px;left:50%;transform:translateX(-50%);font-size:.68rem;letter-spacing:.12em;
     text-transform:uppercase;background:rgba(250,248,242,.9);border:1px dashed rgba(198,141,0,.55);
@@ -108,8 +109,13 @@
   /* quem é */
   .quem{background:var(--paper-2);border-block:1px solid var(--line)}
   .quem-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:center}
-  .quem-photo{aspect-ratio:1;border-radius:22px;background:linear-gradient(160deg,#e3ddc9,#d2ccb5);
-    border:1px solid var(--line);position:relative;display:flex;align-items:center;justify-content:center}
+  .quem-gallery{display:grid;grid-template-columns:1.4fr .8fr .8fr;grid-template-rows:1fr 1fr;gap:10px;aspect-ratio:1}
+  .competition-shot{position:relative;overflow:hidden;margin:0;border-radius:16px;border:1px solid var(--line);
+    background:#e7e2d1;min-width:0}
+  .competition-shot:first-child{grid-row:1 / -1}
+  .competition-shot img{width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block}
+  .competition-shot:first-child img{object-position:center 28%}
+  .competition-shot::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(255,255,255,.18);pointer-events:none}
   .quem p{color:var(--ink-soft);margin-bottom:16px}
   .quem p strong{color:var(--navy)}
 
@@ -119,12 +125,13 @@
   .track::-webkit-scrollbar{display:none}
   .slide{flex:0 0 min(78%,420px);scroll-snap-align:center;border-radius:18px;overflow:hidden;
     border:1px solid var(--line);background:#fff;box-shadow:0 10px 30px rgba(42,56,117,.08)}
-  .ba{display:grid;grid-template-columns:1fr 1fr;aspect-ratio:16/10}
-  .ba > div{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;
-    color:var(--ink-soft);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase}
-  .ba .antes{background:#efece1;border-right:1px solid var(--line)}
-  .ba .depois{background:linear-gradient(180deg,#f6f1dd,#efe7c8)}
-  .ba .depois b{font-family:var(--display);font-style:italic;font-size:1.4rem;color:var(--gold-deep)}
+  .ba{display:grid;grid-template-columns:1fr 1fr;aspect-ratio:59/64}
+  .ba figure{position:relative;overflow:hidden;margin:0;min-width:0}
+  .ba figure:first-child{border-right:1px solid var(--line)}
+  .ba img{width:100%;height:100%;object-fit:cover;display:block}
+  .ba figcaption{position:absolute;left:10px;bottom:10px;padding:5px 9px;border-radius:999px;
+    background:rgba(20,29,68,.82);color:#fff;font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+  .ba .depois figcaption{background:var(--gold);color:var(--navy-deep)}
   .slide-cap{padding:14px 18px;font-size:.85rem;color:var(--ink-soft);border-top:1px solid var(--line)}
   .car-nav{display:flex;gap:10px;justify-content:center;margin-top:24px}
   .car-btn{width:46px;height:46px;border-radius:50%;border:1px solid var(--navy);background:transparent;
@@ -213,20 +220,19 @@
         <p class="cred">Nutricionista <strong>CRN-9 00000 [PLACEHOLDER]</strong> · Atendimento online para todo o Brasil e presencial em BH</p>
       </div>
       <div class="hero-photo rv">
-        <span class="ph-tag">[Foto profissional do Davi]</span>
-        <svg class="ph-sil" viewBox="0 0 200 260" aria-hidden="true">
-          <circle cx="100" cy="62" r="34"/>
-          <path d="M100 108c-42 0-64 26-68 68l-6 84h148l-6-84c-4-42-26-68-68-68Z"/>
-          <path d="M38 150c-14 8-22 26-20 44l8 2 14-40Zm124 0c14 8 22 26 20 44l-8 2-14-40Z"/>
-        </svg>
+        <img src="assets/davi-profissional.webp" alt="Davi Frois, nutricionista esportivo e atleta de fisiculturismo" width="1023" height="1537" fetchpriority="high" decoding="async">
       </div>
     </div>
   </section>
 
   <section class="quem">
     <div class="wrap quem-grid">
-      <div class="quem-photo rv">
-        <span class="ph-tag">[Foto do Davi treinando / competindo]</span>
+      <div class="quem-gallery rv" aria-label="Galeria de fotos de competição do Davi">
+        <figure class="competition-shot"><img src="assets/competition-4.webp" alt="Davi Frois no palco de fisiculturismo exibindo sua medalha" width="1000" height="1496" loading="lazy" decoding="async"></figure>
+        <figure class="competition-shot"><img src="assets/competition-1.webp" alt="Davi Frois em pose frontal durante competição de fisiculturismo" width="1000" height="1402" loading="lazy" decoding="async"></figure>
+        <figure class="competition-shot"><img src="assets/competition-2.webp" alt="Davi Frois em pose de costas durante competição de fisiculturismo" width="1000" height="1402" loading="lazy" decoding="async"></figure>
+        <figure class="competition-shot"><img src="assets/competition-3.webp" alt="Davi Frois no palco durante competição de fisiculturismo" width="900" height="1280" loading="lazy" decoding="async"></figure>
+        <figure class="competition-shot"><img src="assets/competition-5.webp" alt="Davi Frois posando no palco durante competição de fisiculturismo" width="1000" height="1438" loading="lazy" decoding="async"></figure>
       </div>
       <div class="rv">
         <div class="num-rule"><span>quem é</span></div>
@@ -257,10 +263,11 @@
     <p class="sec-lead rv">Transformações reais de pacientes acompanhados de perto.</p>
     <div class="carousel rv">
       <div class="track" id="track">
-        <article class="slide"><div class="ba"><div class="antes">Antes<span>[FOTO]</span></div><div class="depois"><b>Depois</b><span>[FOTO]</span></div></div><div class="slide-cap">[Paciente 1 — descrição do resultado e período — SUBSTITUIR]</div></article>
-        <article class="slide"><div class="ba"><div class="antes">Antes<span>[FOTO]</span></div><div class="depois"><b>Depois</b><span>[FOTO]</span></div></div><div class="slide-cap">[Paciente 2 — descrição do resultado e período — SUBSTITUIR]</div></article>
-        <article class="slide"><div class="ba"><div class="antes">Antes<span>[FOTO]</span></div><div class="depois"><b>Depois</b><span>[FOTO]</span></div></div><div class="slide-cap">[Paciente 3 — descrição do resultado e período — SUBSTITUIR]</div></article>
-        <article class="slide"><div class="ba"><div class="antes">Antes<span>[FOTO]</span></div><div class="depois"><b>Depois</b><span>[FOTO]</span></div></div><div class="slide-cap">[Paciente 4 — descrição do resultado e período — SUBSTITUIR]</div></article>
+        <article class="slide"><div class="ba"><figure class="antes"><img src="assets/before_1-redacted.webp" alt="Registro anterior do paciente 1, com identidade preservada" width="590" height="1280" loading="lazy" decoding="async"><figcaption>Antes</figcaption></figure><figure class="depois"><img src="assets/after_1-redacted.webp" alt="Registro posterior do paciente 1, com identidade preservada" width="590" height="1280" loading="lazy" decoding="async"><figcaption>Depois</figcaption></figure></div><div class="slide-cap">Paciente 1 · evolução individual</div></article>
+        <article class="slide"><div class="ba"><figure class="antes"><img src="assets/before_2-redacted.webp" alt="Registro anterior do paciente 2, com identidade preservada" width="590" height="1280" loading="lazy" decoding="async"><figcaption>Antes</figcaption></figure><figure class="depois"><img src="assets/after_2-redacted.webp" alt="Registro posterior do paciente 2, com identidade preservada" width="590" height="1280" loading="lazy" decoding="async"><figcaption>Depois</figcaption></figure></div><div class="slide-cap">Paciente 2 · evolução individual</div></article>
+        <article class="slide"><div class="ba"><figure class="antes"><img src="assets/before_3-redacted.webp" alt="Registro anterior do paciente 3, com identidade preservada" width="590" height="1280" loading="lazy" decoding="async"><figcaption>Antes</figcaption></figure><figure class="depois"><img src="assets/after_3-redacted.webp" alt="Registro posterior do paciente 3, com identidade preservada" width="590" height="1280" loading="lazy" decoding="async"><figcaption>Depois</figcaption></figure></div><div class="slide-cap">Paciente 3 · evolução individual</div></article>
+        <article class="slide"><div class="ba"><figure class="antes"><img src="assets/before_4-redacted.webp" alt="Registro anterior do paciente 4, com identidade preservada" width="590" height="1280" loading="lazy" decoding="async"><figcaption>Antes</figcaption></figure><figure class="depois"><img src="assets/after_4-redacted.webp" alt="Registro posterior do paciente 4, com identidade preservada" width="590" height="1280" loading="lazy" decoding="async"><figcaption>Depois</figcaption></figure></div><div class="slide-cap">Paciente 4 · evolução individual</div></article>
+        <article class="slide"><div class="ba"><figure class="antes"><img src="assets/before_5-redacted.webp" alt="Registro anterior do paciente 5, com identidade preservada" width="590" height="1280" loading="lazy" decoding="async"><figcaption>Antes</figcaption></figure><figure class="depois"><img src="assets/after_5-redacted.webp" alt="Registro posterior do paciente 5, com identidade preservada" width="590" height="1280" loading="lazy" decoding="async"><figcaption>Depois</figcaption></figure></div><div class="slide-cap">Paciente 5 · evolução individual</div></article>
       </div>
       <div class="car-nav">
         <button class="car-btn" data-dir="-1" aria-label="Anterior">&#8592;</button>

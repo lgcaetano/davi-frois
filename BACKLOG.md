@@ -1,11 +1,14 @@
 # Backlog — pendências antes de produção
 
-Itens que faltam do Davi. Cada um tem um marcador `[PLACEHOLDER]` correspondente nos HTMLs.
+Itens que ainda faltam para a versão final. Os itens concluídos registram o que já foi integrado.
 
 ## Conteúdo obrigatório
 
-- [ ] **Foto profissional do Davi** (hero) — ideal: fundo neutro/escuro, alta resolução, vertical. Substituir o placeholder `.hero-photo` nas 3 variações.
-- [ ] **Fotos antes/depois** — 3 a 6 pares, **com consentimento por escrito dos pacientes**. Substituir os frames do carrossel.
+- [x] **Foto profissional do Davi** — recebida, otimizada em WebP e aplicada ao hero das 3 variações.
+- [x] **Fotos antes/depois** — 5 pares recebidos, otimizados em WebP e aplicados ao carrossel. As cópias publicadas têm tarjas pretas opacas achatadas sobre os olhos; os originais não são referenciados nem versionados.
+- [ ] **Consentimento por escrito dos 5 pacientes** — confirmar antes de tratar a página como produção, mesmo com a identidade visualmente preservada.
+- [ ] **Descrição e período de cada evolução** — hoje os cartões usam apenas "Paciente N · evolução individual" para não inventar dados.
+- [x] **Fotos de competição do Davi** — 5 imagens recebidas, otimizadas e aplicadas à galeria responsiva da seção "Quem é".
 - [ ] **Depoimentos reais** — 3+, com primeiro nome e resultado (ex.: "perdi 12kg em 6 meses"). Os atuais são texto de exemplo marcado com `[DEPOIMENTO — SUBSTITUIR]`.
 - [ ] **Número do WhatsApp** — trocar `5531999999999` em TODOS os links `wa.me` (buscar por `wa.me/` nos arquivos).
 - [ ] **CRN** — número de registro no Conselho Regional de Nutricionistas (aparece no hero e no rodapé como `CRN-9 00000`). Importante para credibilidade e exigência do conselho em publicidade.
@@ -14,9 +17,9 @@ Itens que faltam do Davi. Cada um tem um marcador `[PLACEHOLDER]` correspondente
 ## Infra
 
 - [ ] **Domínio** — sugestão: `davifrois.com.br` (verificar disponibilidade no registro.br). Atualizar `og:url` e JSON-LD.
-- [ ] **Hospedagem** — Cloudflare Pages ou GitHub Pages (grátis). 
+- [x] **Hospedagem provisória** — GitHub Pages em `https://lgcaetano.github.io/davi-frois/`.
 - [ ] **Favicon** — gerar a partir da logo (32px + 180px apple-touch).
-- [ ] **Imagens otimizadas** — quando as fotos chegarem, converter para WebP/AVIF, max ~200KB cada, `loading="lazy"` fora do hero.
+- [x] **Imagens otimizadas** — WebP entre 28–136 KB; carrossel com `loading="lazy"` e hero prioritário.
 - [ ] **Google Search Console + sitemap** após deploy.
 
 ## Decisões pendentes do Davi
