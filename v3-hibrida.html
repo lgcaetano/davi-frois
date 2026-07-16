@@ -48,7 +48,7 @@
   html{scroll-behavior:smooth;overflow-x:hidden}
   body{font-family:var(--body);background:var(--bg);color:var(--ink);line-height:1.62;overflow-x:hidden}
   ::selection{background:var(--gold);color:var(--navy-900)}
-  .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+  .wrap{max-width:1100px;margin:0 auto;padding-inline:24px}
   h1,h2,h3{font-family:var(--display);text-transform:uppercase;letter-spacing:.015em;line-height:1.04}
   h1{font-weight:800}h2{font-weight:700}
 
@@ -65,7 +65,7 @@
     font-family:var(--display);letter-spacing:.05em;font-size:1rem;transition:transform .2s}
   .header-cta:hover{transform:translateY(-2px)}
 
-  .hero{padding:52px 0 60px;position:relative}
+  .hero{padding-block:52px 60px;position:relative}
   .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
   .kicker{display:inline-block;font-family:var(--display);font-weight:700;font-size:1rem;letter-spacing:.24em;
     text-transform:uppercase;color:var(--gold);margin-bottom:20px;border-bottom:2px solid var(--gold);padding-bottom:6px}
@@ -107,7 +107,7 @@
     padding:6px 10px;border-radius:6px}
 
   /* ===== light body ===== */
-  section{padding:78px 0}
+  section{padding-block:78px}
   .sec-kicker{font-family:var(--display);font-weight:700;font-size:.95rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-mid);display:block;margin-bottom:10px}
   .sec-title{font-size:clamp(2.1rem,4.6vw,3.3rem);color:var(--navy);margin-bottom:12px}
   .sec-lead{color:var(--ink-soft);max-width:37rem;margin-bottom:42px}
@@ -179,7 +179,7 @@
   /* ===== dark footer/CTA ===== */
   .bottom{background:linear-gradient(180deg, var(--navy-900), #101736);color:#fff;
     clip-path:polygon(0 5vw, 100% 0, 100% 100%, 0 100%);padding-top:5vw;margin-top:20px}
-  .final{text-align:center;padding:96px 0 80px}
+  .final{text-align:center;padding-block:96px 80px}
   .final .sec-title{color:#fff;font-size:clamp(2.4rem,5.4vw,4rem)}
   .final .sec-title span{color:var(--gold-soft)}
   .final p{color:rgba(255,255,255,.72);max-width:32rem;margin:0 auto 38px}
