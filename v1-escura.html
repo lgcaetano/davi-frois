@@ -82,8 +82,8 @@
   .header-cta:hover{transform:translateY(-2px)}
 
   /* ===== hero ===== */
-  .hero{padding-block:56px 88px}
-  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+  .hero{padding-block:32px 88px}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
   .kicker{display:inline-flex;align-items:center;gap:10px;font-size:.8rem;letter-spacing:.22em;
     text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:22px}
   .kicker::before{content:"";width:34px;height:1px;background:var(--grad-gold)}
@@ -112,7 +112,7 @@
     font-weight:600;color:var(--gold-soft);background:rgba(236,196,64,.06)}
   .obj-text{color:var(--ink-70);max-width:44rem}
 
-  .hero-photo{position:relative;aspect-ratio:4/5;border-radius:20px;overflow:hidden;
+  .hero-photo{position:relative;aspect-ratio:4/5;border-radius:20px;overflow:hidden;align-self:start;margin-top:16px;
     background:linear-gradient(200deg, var(--navy) 0%, var(--navy-900) 70%);
     border:1px solid rgba(236,196,64,.25);
     display:flex;align-items:flex-end;justify-content:center}
@@ -131,11 +131,12 @@
 
   /* quem é */
   .quem{background:linear-gradient(180deg, transparent, rgba(42,56,117,.28), transparent)}
-  .quem-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:stretch}
-  .quem-gallery{display:grid;grid-template-columns:1.4fr .8fr .8fr;grid-template-rows:1fr 1fr;gap:10px;height:100%;min-height:640px}
+  .quem-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+  .quem-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,1fr);gap:10px;height:700px;min-height:0}
   .competition-shot{position:relative;overflow:hidden;margin:0;border-radius:14px;border:1px solid rgba(236,196,64,.22);
     background:var(--navy-950);min-width:0}
-  .competition-shot:first-child{grid-row:1 / -1}
+  .competition-shot:first-child{grid-row:auto}
+  .competition-shot:last-child{grid-column:1 / -1}
   .competition-shot img{width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block}
   .competition-shot:first-child img{object-position:center 28%}
   .competition-shot::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(255,255,255,.04);pointer-events:none}
@@ -230,13 +231,15 @@
     .hero-grid{display:flex;flex-direction:column;gap:0}
     .hero-copy{display:contents}
     .hero-grid .kicker{order:1;align-self:flex-start}
-    .hero-grid .hero-photo{order:2;width:100%;max-width:420px;margin:0 auto 32px}
+    .hero-grid .hero-photo{order:2;width:100%;max-width:420px;margin:0 auto 32px;align-self:center}
     .hero-grid h1{order:3}
     .hero-grid .subtitle{order:4}
     .hero-grid .cta-row{order:5}
     .hero-grid .cred{order:6}
     .quem-grid{grid-template-columns:1fr}
-    .quem-gallery{height:auto;min-height:0;aspect-ratio:1}
+    .quem-gallery{height:auto;min-height:0;aspect-ratio:1;grid-template-columns:1.4fr .8fr .8fr;grid-template-rows:1fr 1fr}
+    .competition-shot:first-child{grid-row:1 / -1}
+    .competition-shot:last-child{grid-column:auto}
     .steps,.depos{grid-template-columns:1fr}
     .experience-list{grid-template-columns:1fr}
     .hero{padding-top:28px}

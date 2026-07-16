@@ -61,10 +61,10 @@
   .header-cta:hover{background:var(--navy-deep);transform:translateY(-1px)}
 
   /* ===== hero ===== */
-  .hero{padding-block:76px 90px;position:relative}
+  .hero{padding-block:44px 90px;position:relative}
   .hero::after{content:"";position:absolute;right:-12vw;top:-6vw;width:44vw;height:44vw;border-radius:50%;
     background:radial-gradient(circle, rgba(236,196,64,.18), transparent 65%);pointer-events:none}
-  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;position:relative}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;position:relative}
   .kicker{display:inline-block;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;
     color:var(--gold-mid);border:1px solid rgba(198,141,0,.35);padding:7px 14px;border-radius:999px;margin-bottom:26px}
   h1{font-size:clamp(2.3rem,5vw,3.7rem);margin-bottom:24px}
@@ -90,7 +90,7 @@
     font-weight:600;color:var(--navy);background:#fff;box-shadow:0 4px 14px rgba(42,56,117,.06)}
   .obj-text{color:var(--ink-soft);max-width:44rem}
 
-  .hero-photo{position:relative;aspect-ratio:4/5;border-radius:200px 200px 22px 22px;overflow:hidden;
+  .hero-photo{position:relative;aspect-ratio:4/5;border-radius:200px 200px 22px 22px;overflow:hidden;align-self:start;margin-top:16px;
     background:linear-gradient(195deg,#e7e2d1, #d6d0ba);border:1px solid var(--line);
     display:flex;align-items:flex-end;justify-content:center;box-shadow:0 24px 60px rgba(42,56,117,.14)}
   .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 22%;display:block}
@@ -109,11 +109,12 @@
 
   /* quem é */
   .quem{background:var(--paper-2);border-block:1px solid var(--line)}
-  .quem-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:stretch}
-  .quem-gallery{display:grid;grid-template-columns:1.4fr .8fr .8fr;grid-template-rows:1fr 1fr;gap:10px;height:100%;min-height:640px}
+  .quem-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:center}
+  .quem-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,1fr);gap:10px;height:700px;min-height:0}
   .competition-shot{position:relative;overflow:hidden;margin:0;border-radius:16px;border:1px solid var(--line);
     background:#e7e2d1;min-width:0}
-  .competition-shot:first-child{grid-row:1 / -1}
+  .competition-shot:first-child{grid-row:auto}
+  .competition-shot:last-child{grid-column:1 / -1}
   .competition-shot img{width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block}
   .competition-shot:first-child img{object-position:center 28%}
   .competition-shot::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(255,255,255,.18);pointer-events:none}
@@ -210,13 +211,15 @@
     .hero-grid{display:flex;flex-direction:column;gap:0}
     .hero-copy{display:contents}
     .hero-grid .kicker{order:1;align-self:flex-start}
-    .hero-grid .hero-photo{order:2;width:100%;max-width:400px;margin:0 auto 32px}
+    .hero-grid .hero-photo{order:2;width:100%;max-width:400px;margin:0 auto 32px;align-self:center}
     .hero-grid h1{order:3}
     .hero-grid .subtitle{order:4}
     .hero-grid .cta-row{order:5}
     .hero-grid .cred{order:6}
     .quem-grid{grid-template-columns:1fr}
-    .quem-gallery{height:auto;min-height:0;aspect-ratio:1}
+    .quem-gallery{height:auto;min-height:0;aspect-ratio:1;grid-template-columns:1.4fr .8fr .8fr;grid-template-rows:1fr 1fr}
+    .competition-shot:first-child{grid-row:1 / -1}
+    .competition-shot:last-child{grid-column:auto}
     .steps{grid-template-columns:1fr}
     .step + .step{border-left:none;border-top:1px solid var(--line)}
     .depos,.experience-list{grid-template-columns:1fr}
