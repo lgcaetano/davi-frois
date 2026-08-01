@@ -3,36 +3,547 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Davi Frois — Escolha a variação de estilo</title>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<title>Davi Frois — Nutrição Esportiva Baseada em Evidências | Belo Horizonte</title>
+<meta name="description" content="Acompanhamento nutricional 100% online com Davi Frois, nutricionista pós-graduado e atleta. Plano individualizado, ajustes por 60 dias e foco em resultados sustentáveis.">
+<link rel="canonical" href="https://lgcaetano.github.io/davi-frois/">
+<link rel="icon" href="assets/logo-dourada.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Davi Frois — Nutrição Esportiva Baseada em Evidências">
+<meta property="og:description" content="Acompanhamento nutricional 100% online por 60 dias, com plano individualizado e ajustes durante todo o processo.">
+<meta property="og:url" content="https://lgcaetano.github.io/davi-frois/">
+<meta property="og:locale" content="pt_BR">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Davi Frois — Nutrição Esportiva",
+  "description": "Acompanhamento nutricional 100% online, personalizado por 60 dias, com foco em emagrecimento, hipertrofia e composição corporal.",
+  "serviceType": "Acompanhamento nutricional online",
+  "areaServed": {"@type": "Country", "name": "Brasil"},
+  "offers": {"@type": "Offer", "price": "349", "priceCurrency": "BRL", "description": "Acompanhamento completo de 60 dias"},
+  "sameAs": ["https://instagram.com/davifrois"]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <style>
-  :root{--navy:#2a3875;--gold:#ecc440;--gold-mid:#c68d00}
+  :root{
+    /* Paleta extraída deterministicamente de assets/logo-dourada.svg */
+    --navy:      #2a3875;
+    --navy-800:  #202c5e;
+    --navy-900:  #161f47;
+    --gold:      #ecc440;
+    --gold-deep: #ad7700;
+    --gold-mid:  #c68d00;
+    --gold-hi:   #ffff95;
+    --gold-soft: #eddc6b;
+    --grad-gold: linear-gradient(160deg, var(--gold-deep) 0%, var(--gold-mid) 27%, var(--gold-hi) 71%, var(--gold-soft) 100%);
+    --bg:        #f5f6fa;
+    --card:      #ffffff;
+    --ink:       #1d2547;
+    --ink-soft:  #58618c;
+    --line:      rgba(42,56,117,.13);
+    --display:   'Barlow Condensed', sans-serif;
+    --body:      'Barlow', sans-serif;
+  }
   *{margin:0;padding:0;box-sizing:border-box}
-  body{font-family:'Instrument Sans',sans-serif;background:#0c1230;color:#fff;min-height:100vh;
-    display:flex;flex-direction:column;align-items:center;justify-content:center;padding:40px 20px;gap:36px}
-  img.logo{height:110px}
-  h1{font-size:1.4rem;font-weight:600;text-align:center;color:rgba(255,255,255,.85)}
-  .cards{display:grid;grid-template-columns:repeat(3,minmax(240px,300px));gap:22px}
-  a.card{display:block;border-radius:16px;overflow:hidden;text-decoration:none;color:inherit;
-    border:1px solid rgba(255,255,255,.12);transition:transform .2s,border-color .2s}
-  a.card:hover{transform:translateY(-6px);border-color:var(--gold)}
-  .swatch{height:130px;display:flex;align-items:center;justify-content:center;
-    font-weight:700;font-size:1.05rem;letter-spacing:.04em}
-  .v1 .swatch{background:linear-gradient(200deg,#2a3875,#0c1230);color:var(--gold)}
-  .v2 .swatch{background:#faf8f2;color:var(--navy)}
-  .v3 .swatch{background:linear-gradient(135deg,#161f47 50%,#f5f6fa 50%);color:var(--gold)}
-  .card-body{padding:16px 18px;background:#141d44;font-size:.85rem;color:rgba(255,255,255,.65)}
-  .card-body b{display:block;color:#fff;font-size:.95rem;margin-bottom:4px}
-  @media(max-width:820px){.cards{grid-template-columns:1fr}}
+  html{scroll-behavior:smooth;overflow-x:hidden}
+  body{font-family:var(--body);background:var(--bg);color:var(--ink);line-height:1.62;overflow-x:hidden}
+  ::selection{background:var(--gold);color:var(--navy-900)}
+  .wrap{max-width:1100px;margin:0 auto;padding-inline:24px}
+  h1,h2,h3{font-family:var(--display);text-transform:uppercase;letter-spacing:.015em;line-height:1.04}
+  h1{font-weight:800}h2{font-weight:700}
+
+  /* ===== dark hero block ===== */
+  .top{background:linear-gradient(200deg, var(--navy) -10%, var(--navy-900) 55%, #101736 100%);color:#fff;
+    clip-path:polygon(0 0, 100% 0, 100% calc(100% - 5.5vw), 0 100%);padding-bottom:9vw;position:relative}
+  .top::before{content:"";position:absolute;inset:0;pointer-events:none;
+    background:radial-gradient(55vw 40vw at 78% 8%, rgba(236,196,64,.16), transparent 60%)}
+  header{padding:20px 0;position:relative}
+  .header-row{display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .logo img{height:62px;width:auto;display:block}
+  .header-cta{font-size:.9rem;font-weight:700;color:var(--navy-900);background:var(--grad-gold);
+    padding:10px 22px;border-radius:8px;text-decoration:none;white-space:nowrap;text-transform:uppercase;
+    font-family:var(--display);letter-spacing:.05em;font-size:1rem;transition:transform .2s}
+  .header-cta:hover{transform:translateY(-2px)}
+
+  .hero{padding-block:28px 60px;position:relative}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+  .kicker{display:inline-block;font-family:var(--display);font-weight:700;font-size:1rem;letter-spacing:.24em;
+    text-transform:uppercase;color:var(--gold);margin-bottom:20px;border-bottom:2px solid var(--gold);padding-bottom:6px}
+  h1{font-size:clamp(2.7rem,6.4vw,4.9rem);margin-bottom:20px}
+  h1 span{color:var(--gold-soft)}
+  .subtitle{font-size:1.08rem;color:rgba(255,255,255,.75);max-width:34rem;margin-bottom:34px}
+  .cred{font-size:.85rem;color:rgba(255,255,255,.5);margin-top:18px}
+  .cred strong{color:var(--gold-soft)}
+
+  .btn-wa{display:inline-flex;align-items:center;gap:13px;font-family:var(--display);font-size:1.4rem;font-weight:700;
+    letter-spacing:.05em;text-transform:uppercase;color:var(--navy-900);background:var(--grad-gold);
+    padding:18px 36px;border-radius:10px;text-decoration:none;
+    box-shadow:0 10px 36px rgba(236,196,64,.35), inset 0 1px 0 rgba(255,255,255,.55);
+    transition:transform .2s,box-shadow .2s}
+  .btn-wa:hover{transform:translateY(-3px) scale(1.01);box-shadow:0 16px 46px rgba(236,196,64,.45), inset 0 1px 0 rgba(255,255,255,.55)}
+
+  .cta-row{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+  .btn-ghost{display:inline-flex;align-items:center;font-family:var(--display);font-size:1.25rem;font-weight:700;
+    letter-spacing:.05em;text-transform:uppercase;color:var(--gold-soft);border:1px solid rgba(236,196,64,.5);
+    padding:16px 28px;border-radius:10px;text-decoration:none;transition:background .2s,transform .2s}
+  .btn-ghost:hover{background:rgba(236,196,64,.12);transform:translateY(-2px)}
+
+  /* para quem é */
+  .pills{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+  .pill{padding:10px 22px;border:1px solid rgba(42,56,117,.35);border-radius:8px;font-family:var(--display);
+    font-weight:700;font-size:1.05rem;letter-spacing:.06em;text-transform:uppercase;color:var(--navy);
+    background:var(--card);border-bottom:3px solid var(--gold)}
+  .obj-text{color:var(--ink-soft);max-width:44rem}
+
+  .hero-photo{position:relative;aspect-ratio:4/5;overflow:hidden;align-self:start;margin-top:16px;
+    background:linear-gradient(200deg,#33418a, var(--navy-900));
+    border:1px solid rgba(236,196,64,.3);border-radius:14px;
+    display:flex;align-items:flex-end;justify-content:center;
+    box-shadow:16px 16px 0 rgba(236,196,64,.22)}
+  .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 22%;display:block}
+  .hero-photo .ph-sil{width:72%;opacity:.32;fill:#fff}
+  .ph-tag{position:absolute;top:14px;left:14px;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;
+    background:rgba(16,23,54,.8);border:1px dashed rgba(236,196,64,.55);color:var(--gold-soft);
+    padding:6px 10px;border-radius:6px}
+
+  /* ===== light body ===== */
+  section{padding-block:39px}
+  .sec-kicker{font-family:var(--display);font-weight:700;font-size:.95rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-mid);display:block;margin-bottom:10px}
+  .sec-title{font-size:clamp(2.1rem,4.6vw,3.3rem);color:var(--navy);margin-bottom:12px}
+  .sec-lead{color:var(--ink-soft);max-width:37rem;margin-bottom:42px}
+
+  .quem-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:52px;align-items:center}
+  .quem-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,1fr);gap:10px;height:700px;min-height:0;
+    filter:drop-shadow(-10px 10px 0 rgba(42,56,117,.12))}
+  .competition-shot{position:relative;overflow:hidden;margin:0;border-radius:10px;border:1px solid var(--line);
+    background:#dfe3f0;min-width:0}
+  .competition-shot:first-child{grid-row:auto}
+  .competition-shot:last-child{grid-column:1 / -1}
+  .competition-shot img{width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block}
+  .competition-shot:first-child img{object-position:center 28%}
+  .competition-shot::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);pointer-events:none}
+  .quem p{color:var(--ink-soft);margin-bottom:16px}
+  .quem p strong{color:var(--navy)}
+  .experience-title{font-family:var(--display);font-size:1.3rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--navy);margin:26px 0 14px}
+  .experience-list{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:24px}
+  .experience-list li{display:flex;align-items:flex-start;gap:10px;padding:14px;border-radius:10px;border:1px solid var(--line);border-left:3px solid var(--gold);background:var(--card);color:var(--ink-soft);font-size:.88rem;line-height:1.45}
+  .experience-icon{font-size:1.1rem;line-height:1.3}
+  .trust-closing{padding-left:16px;border-left:3px solid var(--gold-mid)}
+
+  /* ===== navy strip: antes/depois ===== */
+  .ba-strip{background:linear-gradient(180deg, var(--navy-900), var(--navy-800));color:#fff;
+    clip-path:polygon(0 4vw, 100% 0, 100% calc(100% - 4vw), 0 100%);padding:calc(78px + 4vw) 0}
+  .ba-strip .sec-title{color:#fff}
+  .ba-strip .sec-lead{color:rgba(255,255,255,.7)}
+  .carousel{position:relative;max-width:560px;margin-left:auto;margin-right:auto;overflow:hidden}
+  .track{display:flex;will-change:transform;touch-action:pan-y}
+  .track.is-animated{transition:transform .42s cubic-bezier(.22,.61,.36,1)}
+  .slide{flex:0 0 100%;min-width:100%;border-radius:12px;overflow:hidden;
+    border:1px solid rgba(236,196,64,.25);background:var(--navy-900)}
+  .ba{display:grid;grid-template-columns:1fr 1fr;aspect-ratio:59/64}
+  .ba figure{position:relative;overflow:hidden;margin:0;min-width:0}
+  .ba figure:first-child{border-right:1px solid rgba(236,196,64,.3)}
+  .ba img{width:100%;height:100%;object-fit:cover;display:block}
+  .ba figcaption{position:absolute;left:10px;bottom:10px;padding:5px 9px;border-radius:6px;
+    background:rgba(16,23,54,.84);color:#fff;font-family:var(--display);font-size:.78rem;font-weight:700;
+    letter-spacing:.1em;text-transform:uppercase}
+  .ba .depois figcaption{background:var(--gold);color:var(--navy-900)}
+  .slide-cap{padding:13px 18px;font-size:.85rem;color:rgba(255,255,255,.7);border-top:1px solid rgba(255,255,255,.07)}
+  .car-nav{display:flex;gap:10px;align-items:center;justify-content:center;margin-top:22px}
+  .car-btn{width:46px;height:46px;border-radius:8px;border:1px solid rgba(236,196,64,.5);background:transparent;
+    color:var(--gold);font-size:1.2rem;cursor:pointer;transition:all .2s}
+  .car-btn:hover{background:var(--gold);color:var(--navy-900)}
+  .car-dots{display:flex;align-items:center;gap:8px;padding:0 4px}
+  .car-dot{width:9px;height:9px;padding:0;border-radius:50%;border:1px solid rgba(236,196,64,.7);
+    background:transparent;cursor:pointer;transition:background .2s,transform .2s}
+  .car-dot.is-active{background:var(--gold);transform:scale(1.22)}
+  .disclaimer{margin-top:28px;padding:16px 20px;border-left:3px solid var(--gold);
+    background:rgba(236,196,64,.08);border-radius:0 10px 10px 0;font-size:.86rem;color:rgba(255,255,255,.72)}
+
+  /* como funciona */
+  .steps{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+  .step{padding:34px 28px;border-radius:14px;background:var(--card);border:1px solid var(--line);
+    border-top:4px solid var(--gold);box-shadow:0 10px 28px rgba(42,56,117,.07);transition:transform .25s}
+  .step:hover{transform:translateY(-6px)}
+  .step .n{font-family:var(--display);font-weight:800;font-size:2.8rem;line-height:1;color:var(--navy);
+    display:block;margin-bottom:14px}
+  .step .n small{font-size:1rem;color:var(--gold-mid);vertical-align:super;letter-spacing:.1em}
+  .step h3{font-size:1.35rem;color:var(--navy);margin-bottom:8px}
+  .step p{color:var(--ink-soft);font-size:.95rem}
+
+  /* perguntas frequentes */
+  .faq-list{max-width:900px}
+  .faq-item{border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;background:var(--card);overflow:hidden}
+  .faq-item + .faq-item{margin-top:10px}
+  .faq-item summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:20px 22px;color:var(--navy);font-family:var(--display);font-size:1.15rem;font-weight:700;text-transform:uppercase;letter-spacing:.025em}
+  .faq-item summary::-webkit-details-marker{display:none}
+  .faq-item summary::after{content:"+";flex:none;font-size:1.55rem;line-height:1;color:var(--gold-mid)}
+  .faq-item[open] summary{color:var(--gold-mid)}
+  .faq-item[open] summary::after{content:"−"}
+  .faq-answer{padding:0 22px 20px;color:var(--ink-soft)}
+  .faq-answer p + p{margin-top:10px}
+  .faq-answer strong{color:var(--navy)}
+
+  /* depoimentos */
+  .depos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .depo{padding:30px 26px;border-radius:14px;background:var(--card);border:1px solid var(--line);
+    display:flex;flex-direction:column;gap:14px;box-shadow:0 10px 28px rgba(42,56,117,.07)}
+  .depo .stars{color:var(--gold-mid);letter-spacing:3px}
+  .depo blockquote{color:var(--ink-soft);font-size:.97rem;font-style:italic}
+  .depo cite{font-style:normal;font-family:var(--display);font-weight:700;text-transform:uppercase;
+    letter-spacing:.06em;color:var(--navy);font-size:1rem}
+  .depo .ph-note{font-size:.68rem;color:#a0a5be;text-transform:uppercase;letter-spacing:.1em}
+
+  /* ===== dark footer/CTA ===== */
+  .bottom{background:linear-gradient(180deg, var(--navy-900), #101736);color:#fff;
+    clip-path:polygon(0 5vw, 100% 0, 100% 100%, 0 100%);padding-top:5vw;margin-top:20px}
+  .final{text-align:center;padding-block:96px 80px}
+  .final .sec-title{color:#fff;font-size:clamp(2.4rem,5.4vw,4rem)}
+  .final .sec-title span{color:var(--gold-soft)}
+  .final p{color:rgba(255,255,255,.72);max-width:32rem;margin:0 auto 38px}
+  footer{border-top:1px solid rgba(255,255,255,.1);padding:32px 0 40px;font-size:.85rem;color:rgba(255,255,255,.45)}
+  .foot-row{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+  footer a{color:var(--gold-soft);text-decoration:none;font-weight:600}
+  .foot-disc{margin-top:14px;font-size:.75rem;max-width:52rem}
+
+  .wa-float{position:fixed;right:22px;bottom:22px;z-index:50;width:60px;height:60px;border-radius:14px;
+    background:var(--grad-gold);display:flex;align-items:center;justify-content:center;
+    box-shadow:0 8px 30px rgba(236,196,64,.5);transition:transform .2s}
+  .wa-float:hover{transform:scale(1.08) rotate(-4deg)}
+
+  html.js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+  html.js .rv.on{opacity:1;transform:none}
+
+  @media (max-width:840px){
+    .hero-grid{display:flex;flex-direction:column;gap:0}
+    .hero-copy{display:contents}
+    .hero-grid .kicker{order:1;align-self:flex-start}
+    .hero-grid .hero-photo{order:2;width:100%;max-width:400px;margin:0 auto 32px;align-self:center;box-shadow:10px 10px 0 rgba(236,196,64,.22)}
+    .hero-grid h1{order:3}
+    .hero-grid .subtitle{order:4}
+    .hero-grid .cta-row{order:5}
+    .hero-grid .cred{order:6}
+    .quem-grid{grid-template-columns:1fr}
+    .quem-gallery{height:auto;min-height:0;aspect-ratio:1;grid-template-columns:1.4fr .8fr .8fr;grid-template-rows:1fr 1fr}
+    .competition-shot:first-child{grid-row:1 / -1}
+    .competition-shot:last-child{grid-column:auto}
+    .steps,.depos{grid-template-columns:1fr}
+    .experience-list{grid-template-columns:1fr}
+    .hero{padding-top:26px}
+    .logo img{height:50px}
+  }
 </style>
 </head>
 <body>
-  <img class="logo" src="assets/logo-branca.svg" alt="Davi Frois">
-  <h1>Escolha a variação de estilo para a landing page</h1>
-  <div class="cards">
-    <a class="card v1" href="v1-escura.html"><div class="swatch">V1 — Escura</div><div class="card-body"><b>Aço &amp; Ouro</b>Navy profundo, dourado metálico, tipografia condensada atlética. A principal candidata.</div></a>
-    <a class="card v2" href="v2-clara.html"><div class="swatch">V2 — Clara</div><div class="card-body"><b>Editorial</b>Fundo claro, serifa elegante, tom de consultório premium. Máxima legibilidade.</div></a>
-    <a class="card v3" href="v3-hibrida.html"><div class="swatch">V3 — Híbrida</div><div class="card-body"><b>Esportiva</b>Hero escuro com cortes diagonais, corpo claro, energia de marca esportiva.</div></a>
+
+<div class="top">
+  <header class="wrap">
+    <div class="header-row">
+      <a class="logo" href="#topo" aria-label="Davi Frois — início">
+        <img src="assets/logo-branca.svg" alt="Davi Frois Nutrição Esportiva">
+      </a>
+      <a class="header-cta" href="https://wa.me/553195222552?text=Ol%C3%A1%20Davi!%20Quero%20come%C3%A7ar%20meu%20acompanhamento." target="_blank" rel="noopener">Começar atendimento</a>
+    </div>
+  </header>
+
+  <section class="hero wrap" id="topo">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <span class="kicker">Nutricionista · Atleta · BH</span>
+        <h1>Nutrição esportiva <span>baseada em evidências</span>, aplicada por quem vive o esporte.</h1>
+        <p class="subtitle">Alimentação precisa funcionar no dia a dia, na vida real. Por isso, uno a ciência à experiência prática para criar estratégias que se encaixem na sua rotina, com comida de verdade e foco em resultados duradouros.</p>
+        <div class="cta-row">
+          <a class="btn-wa" href="https://wa.me/553195222552?text=Ol%C3%A1%20Davi!%20Quero%20come%C3%A7ar%20meu%20acompanhamento." target="_blank" rel="noopener">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4-4.9-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5l-.3.5c-.2.2-.3.4-.1.7.1.3.7 1.1 1.5 1.8 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.7.8c.3.1.5.2.5.3.1.1.1.6-.1 1Z"/></svg>
+            Chamar no WhatsApp
+          </a>
+          <a class="btn-ghost" href="#acompanhamento">Conhecer o acompanhamento</a>
+        </div>
+        <p class="cred">Nutricionista esportivo · Atendimento 100% online para todo o Brasil</p>
+      </div>
+      <div class="hero-photo rv">
+        <img src="assets/davi-profissional.webp" alt="Davi Frois, nutricionista esportivo e atleta de fisiculturismo" width="1023" height="1537" fetchpriority="high" decoding="async">
+      </div>
+    </div>
+  </section>
+</div>
+
+<main>
+  <section class="wrap">
+    <div class="quem-grid">
+      <div class="quem-gallery rv" aria-label="Galeria de fotos de competição do Davi">
+        <figure class="competition-shot"><img src="assets/competition-4.webp" alt="Davi Frois no palco de fisiculturismo exibindo sua medalha" width="1000" height="1496" loading="lazy" decoding="async"></figure>
+        <figure class="competition-shot"><img src="assets/competition-1.webp" alt="Davi Frois em pose frontal durante competição de fisiculturismo" width="1000" height="1402" loading="lazy" decoding="async"></figure>
+        <figure class="competition-shot"><img src="assets/competition-2.webp" alt="Davi Frois em pose de costas durante competição de fisiculturismo" width="1000" height="1402" loading="lazy" decoding="async"></figure>
+        <figure class="competition-shot"><img src="assets/competition-3.webp" alt="Davi Frois no palco durante competição de fisiculturismo" width="900" height="1280" loading="lazy" decoding="async"></figure>
+        <figure class="competition-shot"><img src="assets/competition-5.webp" alt="Davi Frois posando no palco durante competição de fisiculturismo" width="1000" height="1438" loading="lazy" decoding="async"></figure>
+      </div>
+      <div class="trust-copy rv">
+        <span class="sec-kicker">Experiência</span>
+        <h2 class="sec-title">Por que confiar em mim?</h2>
+        <p><strong>Sou Davi Frois, nutricionista esportivo e atleta de fisiculturismo.</strong> Minha missão é oferecer um acompanhamento baseado em ciência, experiência prática e atenção individual a cada paciente.</p>
+        <p>Ao longo da minha trajetória, construí uma base sólida para ajudar pessoas a emagrecer, ganhar massa muscular e melhorar a composição corporal com estratégias eficientes e sustentáveis.</p>
+        <h3 class="experience-title">Minha experiência</h3>
+        <ul class="experience-list">
+          <li><span class="experience-icon" aria-hidden="true">🎓</span><span>Nutricionista pós-graduado em Emagrecimento e Metabolismo pela UniGuaçu.</span></li>
+          <li><span class="experience-icon" aria-hidden="true">🏆</span><span>Atleta de fisiculturismo, com experiência prática em preparação física e composição corporal.</span></li>
+          <li><span class="experience-icon" aria-hidden="true">🥇</span><span>Participação em 7 competições de fisiculturismo.</span></li>
+          <li><span class="experience-icon" aria-hidden="true">👥</span><span>Mais de 400 pacientes diferentes atendidos.</span></li>
+          <li><span class="experience-icon" aria-hidden="true">📈</span><span>Mais de 500 atendimentos realizados.</span></li>
+          <li><span class="experience-icon" aria-hidden="true">💻</span><span>Atendimento 100% online, com acompanhamento personalizado durante todo o processo.</span></li>
+        </ul>
+        <p class="trust-closing">Acredito que resultados consistentes não vêm de dietas extremas, mas de um planejamento individualizado, baseado em evidências científicas e adaptado à rotina de cada pessoa. Meu compromisso é oferecer um acompanhamento próximo, prático e focado em resultados reais e duradouros.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="acompanhamento">
+    <span class="sec-kicker rv">Para quem é</span>
+    <h2 class="sec-title rv">Nutrição individualizada para diferentes objetivos e realidades</h2>
+    <p class="obj-text rv">Seja para emagrecer, ganhar massa muscular, melhorar a composição corporal, buscar alta performance ou cuidar da saúde e da qualidade de vida — cada pessoa tem uma rotina, um objetivo e uma relação diferente com a alimentação. Por isso, o acompanhamento é individualizado e pensado para funcionar na prática, no seu dia a dia, respeitando a sua realidade e as suas necessidades — independentemente de você estar começando agora ou já ter anos de experiência.</p>
+    <div class="pills rv">
+      <span class="pill">Emagrecimento</span>
+      <span class="pill">Hipertrofia</span>
+      <span class="pill">Saúde &amp; qualidade de vida</span>
+      <span class="pill">Composição corporal</span>
+      <span class="pill">Performance esportiva</span>
+    </div>
+  </section>
+
+  <div class="ba-strip">
+    <div class="wrap">
+      <span class="sec-kicker rv">Resultados</span>
+      <h2 class="sec-title rv">Antes &amp; Depois</h2>
+      <p class="sec-lead rv">Transformações reais de pacientes acompanhados de perto.</p>
+      <div class="carousel rv">
+        <div class="track" id="track">
+          <article class="slide"><div class="ba"><figure class="antes"><img src="assets/before_1-redacted.webp" alt="Registro anterior do paciente 1, com identidade preservada" width="590" height="1280" loading="lazy" decoding="async"><figcaption>Antes</figcaption></figure><figure class="depois"><img src="assets/after_1-redacted.webp?v=2" alt="Registro posterior do paciente 1, com identidade preservada" width="590" height="1280" loading="lazy" decoding="async"><figcaption>Depois</figcaption></figure></div><div class="slide-cap">Paciente 1 · evolução individual</div></article>
+          <article class="slide"><div class="ba"><figure class="antes"><img src="assets/before_2-redacted.webp" alt="Registro anterior do paciente 2, com identidade preservada" width="590" height="1280" loading="lazy" decoding="async"><figcaption>Antes</figcaption></figure><figure class="depois"><img src="assets/after_2-redacted.webp" alt="Registro posterior do paciente 2, com identidade preservada" width="590" height="1280" loading="lazy" decoding="async"><figcaption>Depois</figcaption></figure></div><div class="slide-cap">Paciente 2 · evolução individual</div></article>
+          <article class="slide"><div class="ba"><figure class="antes"><img src="assets/before_3-redacted.webp" alt="Registro anterior do paciente 3, com identidade preservada" width="590" height="1280" loading="lazy" decoding="async"><figcaption>Antes</figcaption></figure><figure class="depois"><img src="assets/after_3-redacted.webp" alt="Registro posterior do paciente 3, com identidade preservada" width="590" height="1280" loading="lazy" decoding="async"><figcaption>Depois</figcaption></figure></div><div class="slide-cap">Paciente 3 · evolução individual</div></article>
+          <article class="slide"><div class="ba"><figure class="antes"><img src="assets/before_4-redacted.webp" alt="Registro anterior do paciente 4, com identidade preservada" width="590" height="1280" loading="lazy" decoding="async"><figcaption>Antes</figcaption></figure><figure class="depois"><img src="assets/after_4-redacted.webp" alt="Registro posterior do paciente 4, com identidade preservada" width="590" height="1280" loading="lazy" decoding="async"><figcaption>Depois</figcaption></figure></div><div class="slide-cap">Paciente 4 · evolução individual</div></article>
+          <article class="slide"><div class="ba"><figure class="antes"><img src="assets/before_5-redacted.webp" alt="Registro anterior do paciente 5, com identidade preservada" width="590" height="1280" loading="lazy" decoding="async"><figcaption>Antes</figcaption></figure><figure class="depois"><img src="assets/after_5-redacted.webp" alt="Registro posterior do paciente 5, com identidade preservada" width="590" height="1280" loading="lazy" decoding="async"><figcaption>Depois</figcaption></figure></div><div class="slide-cap">Paciente 5 · evolução individual</div></article>
+          <article class="slide"><div class="ba"><figure class="antes"><img src="assets/before_6-redacted.webp" alt="Registro anterior do paciente 6, com identidade preservada" width="590" height="1280" loading="lazy" decoding="async"><figcaption>Antes</figcaption></figure><figure class="depois"><img src="assets/after_6-redacted.webp" alt="Registro posterior do paciente 6, com identidade preservada" width="590" height="1280" loading="lazy" decoding="async"><figcaption>Depois</figcaption></figure></div><div class="slide-cap">Paciente 6 · evolução individual</div></article>
+        </div>
+        <div class="car-nav">
+          <button class="car-btn" data-dir="-1" aria-label="Ver resultado anterior">&#8592;</button>
+          <div class="car-dots" role="group" aria-label="Escolher resultado"></div>
+          <button class="car-btn" data-dir="1" aria-label="Ver próximo resultado">&#8594;</button>
+        </div>
+      </div>
+      <p class="disclaimer rv">Os resultados apresentados são individuais e não representam garantia de resultados semelhantes. Cada evolução depende de fatores como características individuais, adesão ao plano, constância e dedicação ao longo do processo.</p>
+    </div>
   </div>
+
+  <section class="wrap">
+    <span class="sec-kicker rv">O processo</span>
+    <h2 class="sec-title rv">Como funciona o acompanhamento</h2>
+    <p class="sec-lead rv">Agendamento, consulta online, plano alimentar individualizado e 60 dias de acompanhamento.</p>
+    <div class="steps">
+      <div class="step rv"><span class="n">01<small>/04</small></span><h3>Agendamento e envio das informações</h3><p>Após o agendamento da consulta, solicito algumas informações para otimizar nosso atendimento: peso, altura, data de nascimento e 3 fotos corporais (frente, costas e perfil). As fotos podem ser feitas de shorts e top ou da forma que o paciente se sentir mais confortável, desde que permitam uma boa avaliação física.</p></div>
+      <div class="step rv"><span class="n">02<small>/04</small></span><h3>Consulta online por videochamada</h3><p>Nossa consulta é realizada de forma 100% online, por videochamada. Durante o atendimento, realizo uma anamnese completa para compreender sua rotina, histórico, objetivos, dificuldades, preferências alimentares e demais fatores importantes para a elaboração da estratégia nutricional.</p></div>
+      <div class="step rv"><span class="n">03<small>/04</small></span><h3>Plano alimentar entregue na consulta</h3><p>Ao longo da própria consulta, elaboro o seu plano alimentar de forma totalmente individualizada. Antes do término do atendimento, explico toda a estratégia, esclareço suas dúvidas e você já sai com sua dieta pronta para iniciar imediatamente.</p></div>
+      <div class="step rv"><span class="n">04<small>/04</small></span><h3>Acompanhamento por 60 dias</h3><p>Após a consulta, você contará com 60 dias de acompanhamento, período em que realizaremos os ajustes necessários conforme sua evolução. O objetivo é garantir que o planejamento continue alinhado aos seus resultados e à sua rotina.</p></div>
+    </div>
+  </section>
+
+  <section class="wrap faq-section" id="faq">
+    <span class="sec-kicker rv">Dúvidas</span>
+    <h2 class="sec-title rv">Perguntas frequentes</h2>
+    <p class="sec-lead rv">Tudo o que você precisa saber antes de começar.</p>
+    <div class="faq-list rv">
+      <details class="faq-item" open>
+        <summary>Como funciona o acompanhamento?</summary>
+        <div class="faq-answer"><p>O acompanhamento é realizado 100% online, por videochamada. Antes da consulta, você envia seu peso, altura, data de nascimento e três fotos corporais para avaliação.</p><p>Durante a consulta, faço uma anamnese completa para entender sua rotina, seus objetivos, preferências alimentares e dificuldades. A dieta é elaborada e entregue durante o próprio atendimento.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Preciso enviar fotos?</summary>
+        <div class="faq-answer"><p>As fotos são importantes para avaliar sua composição corporal e acompanhar sua evolução ao longo do processo.</p><p>Você pode enviá-las de short, top, roupa de banho ou da forma que se sentir mais confortável. As imagens são utilizadas exclusivamente para avaliação e acompanhamento, com total privacidade.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>O acompanhamento serve apenas para emagrecimento?</summary>
+        <div class="faq-answer"><p>Não. O acompanhamento é indicado para quem deseja emagrecer, ganhar massa muscular, melhorar a composição corporal, organizar a alimentação ou alcançar objetivos relacionados à saúde e ao desempenho físico.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>A dieta é personalizada?</summary>
+        <div class="faq-answer"><p>Sim. O planejamento alimentar é desenvolvido individualmente, considerando sua rotina, preferências, horários, objetivos, condições de saúde e os alimentos que fazem parte do seu dia a dia.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Vou precisar comer alimentos difíceis ou caros?</summary>
+        <div class="faq-answer"><p>Não. A dieta é montada com alimentos acessíveis e compatíveis com sua realidade. O objetivo é criar um planejamento que você realmente consiga seguir.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Posso substituir alimentos da dieta?</summary>
+        <div class="faq-answer"><p>Sim. O planejamento pode incluir opções de substituição para facilitar sua rotina e aumentar sua liberdade alimentar sem comprometer os resultados.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Quanto tempo dura o acompanhamento?</summary>
+        <div class="faq-answer"><p>O acompanhamento tem duração de 60 dias. Durante esse período, você poderá tirar dúvidas, informar dificuldades e realizar os ajustes necessários no planejamento.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>A dieta é entregue quando?</summary>
+        <div class="faq-answer"><p>A dieta é elaborada e entregue durante a própria consulta, após a anamnese e a avaliação individual.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Como são feitos os ajustes?</summary>
+        <div class="faq-answer"><p>Os ajustes são realizados de acordo com sua evolução, adesão, dificuldades, mudanças na rotina e resposta ao planejamento alimentar.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Preciso treinar para fazer o acompanhamento?</summary>
+        <div class="faq-answer"><p>Não. O acompanhamento pode ser realizado mesmo por quem ainda não pratica atividade física. A estratégia será adaptada ao seu momento e aos seus objetivos.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Qual é o valor do acompanhamento?</summary>
+        <div class="faq-answer"><p>O investimento para o acompanhamento completo de 60 dias é de <strong>R$ 349</strong>.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Como faço para agendar?</summary>
+        <div class="faq-answer"><p>Basta clicar no botão abaixo e entrar em contato pelo WhatsApp. Você receberá todas as orientações para realizar o pagamento, enviar seus dados e agendar a consulta.</p></div>
+      </details>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS — remover hidden quando houver depoimentos reais aprovados -->
+  <section class="wrap" id="depoimentos" hidden>
+    <span class="sec-kicker rv">Depoimentos</span>
+    <h2 class="sec-title rv">O que dizem os pacientes</h2>
+    <p class="sec-lead rv">Quem vive o acompanhamento na prática.</p>
+    <div class="depos">
+      <div class="depo rv"><span class="stars">★★★★★</span><blockquote>"O plano finalmente coube na minha rotina. Nada de dieta impossível — comida de verdade e constância."</blockquote><cite>Nome Sobrenome</cite><span class="ph-note">[Depoimento — substituir]</span></div>
+      <div class="depo rv"><span class="stars">★★★★★</span><blockquote>"Acompanhamento de perto de verdade. Cada ajuste fez diferença na minha evolução no treino."</blockquote><cite>Nome Sobrenome</cite><span class="ph-note">[Depoimento — substituir]</span></div>
+      <div class="depo rv"><span class="stars">★★★★★</span><blockquote>"Ele entende porque vive isso. É outra coisa ser orientado por quem também compete e faz dieta."</blockquote><cite>Nome Sobrenome</cite><span class="ph-note">[Depoimento — substituir]</span></div>
+    </div>
+  </section>
+</main>
+
+<div class="bottom">
+  <section class="final wrap">
+    <h2 class="sec-title rv">Pronto para destravar sua <span>melhor versão?</span></h2>
+    <p class="rv">Comece hoje um acompanhamento individualizado, baseado em ciência e adaptado à sua rotina.</p>
+    <a class="btn-wa rv" href="https://wa.me/553195222552?text=Ol%C3%A1%20Davi!%20Quero%20come%C3%A7ar%20meu%20acompanhamento." target="_blank" rel="noopener">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4-4.9-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5l-.3.5c-.2.2-.3.4-.1.7.1.3.7 1.1 1.5 1.8 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.7.8c.3.1.5.2.5.3.1.1.1.6-.1 1Z"/></svg>
+      Começar atendimento
+    </a>
+  </section>
+  <footer>
+    <div class="wrap">
+      <div class="foot-row">
+        <span>© <span id="yr"></span> Davi Frois — Nutricionista esportivo</span>
+        <a href="https://instagram.com/davifrois" target="_blank" rel="noopener">@davifrois</a>
+      </div>
+      <p class="foot-disc">Os resultados do acompanhamento nutricional variam de pessoa para pessoa e dependem de inúmeros fatores individuais. Este serviço não garante resultados específicos.</p>
+    </div>
+  </footer>
+</div>
+
+<a class="wa-float" href="https://wa.me/553195222552?text=Ol%C3%A1%20Davi!%20Quero%20come%C3%A7ar%20meu%20acompanhamento." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="#101736" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4-4.9-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5l-.3.5c-.2.2-.3.4-.1.7.1.3.7 1.1 1.5 1.8 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.7.8c.3.1.5.2.5.3.1.1.1.6-.1 1Z"/></svg>
+</a>
+
+<script>
+  document.documentElement.classList.add('js');
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  const track = document.getElementById('track');
+  const carousel = track.closest('.carousel');
+  const originals = [...track.querySelectorAll('.slide')];
+  const dotsRoot = carousel.querySelector('.car-dots');
+  const total = originals.length;
+  let active = 0;
+  let position = 1;
+  let moving = false;
+  let timer;
+  let dragStart;
+
+  const dots = originals.map((slide, index) => {
+    const dot = document.createElement('button');
+    dot.type = 'button';
+    dot.className = 'car-dot';
+    dot.setAttribute('aria-label', 'Ver resultado ' + (index + 1));
+    dotsRoot.append(dot);
+    return dot;
+  });
+
+  track.prepend(originals[total - 1].cloneNode(true));
+  track.append(originals[0].cloneNode(true));
+  const slides = [...track.querySelectorAll('.slide')];
+
+  const render = () => {
+    track.style.transform = 'translate3d(-' + (position * 100) + '%,0,0)';
+    dots.forEach((dot, index) => {
+      dot.classList.toggle('is-active', index === active);
+      if (index === active) dot.setAttribute('aria-current', 'true');
+      else dot.removeAttribute('aria-current');
+    });
+    slides.forEach((slide, index) => {
+      const number = (index - 1 + total) % total;
+      slide.setAttribute('role', 'group');
+      slide.setAttribute('aria-roledescription', 'slide');
+      slide.setAttribute('aria-label', 'Resultado ' + (number + 1) + ' de ' + total);
+      slide.setAttribute('aria-hidden', index === position ? 'false' : 'true');
+    });
+  };
+
+  const finish = () => {
+    clearTimeout(timer);
+    if (position === 0 || position === total + 1) {
+      position = position === 0 ? total : 1;
+      track.classList.remove('is-animated');
+      render();
+      track.getBoundingClientRect();
+      track.classList.add('is-animated');
+    }
+    moving = false;
+  };
+
+  const go = nextPosition => {
+    if (moving || nextPosition === position) return;
+    moving = true;
+    position = nextPosition;
+    active = (position - 1 + total) % total;
+    track.classList.add('is-animated');
+    render();
+    timer = setTimeout(finish, 520);
+  };
+
+  const step = direction => go(position + direction);
+  dots.forEach((dot, index) => dot.addEventListener('click', () => go(index + 1)));
+  carousel.querySelectorAll('.car-btn').forEach(button => {
+    button.addEventListener('click', () => step(Number(button.dataset.dir)));
+  });
+  track.addEventListener('transitionend', event => {
+    if (event.propertyName === 'transform') finish();
+  });
+  track.addEventListener('dragstart', event => event.preventDefault());
+  track.addEventListener('pointerdown', event => {
+    if (moving || (event.pointerType === 'mouse' && event.button !== 0)) return;
+    dragStart = event.clientX;
+    track.setPointerCapture?.(event.pointerId);
+  });
+  track.addEventListener('pointerup', event => {
+    if (dragStart === undefined) return;
+    const distance = event.clientX - dragStart;
+    dragStart = undefined;
+    if (Math.abs(distance) > 45) step(distance > 0 ? -1 : 1);
+  });
+  track.addEventListener('pointercancel', () => { dragStart = undefined; });
+  carousel.setAttribute('tabindex', '0');
+  carousel.setAttribute('role', 'region');
+  carousel.setAttribute('aria-roledescription', 'carrossel');
+  carousel.setAttribute('aria-label', 'Resultados de antes e depois');
+  carousel.addEventListener('keydown', event => {
+    if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+    event.preventDefault();
+    step(event.key === 'ArrowLeft' ? -1 : 1);
+  });
+
+  render();
+  requestAnimationFrame(() => track.classList.add('is-animated'));
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); }
+  }), {threshold: .15});
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+</script>
 </body>
 </html>
